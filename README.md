@@ -1,0 +1,49 @@
+# SimpleMDM Lab
+
+## About This Project
+
+This lab is an end-to-end walkthrough of building a production-style Apple endpoint management environment from scratch using **SimpleMDM**, **Apple Push Notification service (APNs)**, **Apple Business Manager**, and **custom configuration profiles**. The goal was to simulate the kind of work an IT admin or MDM solutions engineer would do when onboarding a fleet of Macs at a small company, from initial enrollment through app deployment, hardening, and ongoing management.
+
+## What This Lab Covers
+
+- SimpleMDM tenant setup, push certificate generation, and APNs trust chain
+- Dynamic group targeting based on device attributes
+- Disk encryption with FileVault and recovery key escrow to MDM
+- Application firewall enforcement
+- Managed Software Updates with a deferral window for minor releases
+- Passcode and screen lock policy enforcement
+- Automatic app deployment with Google Chrome, plus self-service install options for Firefox and Brave
+- Custom app packaging for the PDQ Connect agent
+- Managed Zoom deployment with enforced sign-in, SSO, and feature restrictions delivered via a managed app config
+- Custom configuration profile authoring and upload
+- Supervised Mode concepts and the ADE (formerly DEP) enrollment flow
+- Notes on managing a mixed macOS and Windows fleet, tying back to the Intune lab
+
+## Lab Writeup
+
+Each section below links to a dedicated page with full steps and screenshots.
+
+1. [**Set up the lab environment**](Writeup/01-setting-up-the-lab.md)
+   1. Sign up for the SimpleMDM trial
+   2. Generate the APNs CSR from SimpleMDM
+   3. Sign the CSR through the Apple Push Certificates Portal
+   4. Upload the signed certificate back into SimpleMDM
+
+## Repo Contents
+
+| Folder / File | What it is                                                      |
+| ------------- | --------------------------------------------------------------- |
+| `Writeup/`    | Step-by-step lab documentation with screenshots                 |
+
+## Helpful Links
+
+### Admin Portals
+
+- **SimpleMDM admin:** https://a.simplemdm.com
+- **Apple Push Certificates Portal:** https://identity.apple.com/pushcert
+- **Apple Business Manager:** https://business.apple.com
+
+### Trials and Downloads
+
+- **SimpleMDM free trial:** https://simplemdm.com/pricing/
+- **Zoom IT installer:** https://zoom.us/download/zoomitinstaller
