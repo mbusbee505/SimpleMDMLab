@@ -30,6 +30,11 @@ Each section below links to a dedicated page with full steps and screenshots.
 	4. Upload the signed certificate back into SimpleMDM
 2. [**Build the macOS dynamic group**](02-create-dynamic-group.md)
 	1. Define the device attribute rules
+3. [**Harden the fleet with profiles**](03-device-hardening-profiles.md)
+	1. FileVault with MDM key escrow
+	2. Application Firewall
+	3. Managed Software Updates with a 10 day deferral on minor releases
+	4. 15 minute screen lock enforcement
 ## Repo Contents
 
 | Folder / File | What it is                                                      |
