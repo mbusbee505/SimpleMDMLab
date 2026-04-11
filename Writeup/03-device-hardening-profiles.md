@@ -10,11 +10,11 @@ Next we will develop profiles for our macOS devices that will automatically take
 
 Navigate to the Profiles page by clicking Configs > Profiles on the left navigation bar. To create a new profile click the `Create Profile` button in the top right corner.
 
-![](03-hardening-profiles.png)
+![](./attachments/03-hardening-profiles.png)
 
 The Create Profile page gives you different prebuilt options broken down by OS Family. 
 
-![](03-device-hardening-profiles.png)
+![](./attachments/03-device-hardening-profiles.png)
 
 # Enable FileVault
 
@@ -28,7 +28,7 @@ In the Create Profile screen, select the option named `FileVault`.  Use the foll
 - Escrow the recovery key: Checked
 - Force FileVault to be enabled in Setup Assistant: Checked
 
-![](03-device-hardening-profiles-1.png)
+![](./attachments/03-device-hardening-profiles-1.png)
 
 Once everything is in place click the `Save` button at the bottom of the config page. Applying this profile to the macOS dynamic group will have the following effects:
 
@@ -51,7 +51,7 @@ Just like the last profile we can create a new one by going back to the Config >
 
 With these settings in place click `Save` to build the profile.
 
-![](03-device-hardening-profiles-2.png)
+![](./attachments/03-device-hardening-profiles-2.png)
 
 This will force the Firewall to be enabled and will additionally use Stealth Mode to disable ping requests to the device for added security. Admins also have the ability to finetune this firewall by adding additional rules to block or allow connections to specific applications.
 
@@ -66,7 +66,7 @@ To build the profile go to Configs > Profiles > Create Profile > Managed Softwar
 - Enforce By: Relative Date
 - Days After Public Release: 10
 
-![](03-device-hardening-profiles-3.png)
+![](./attachments/03-device-hardening-profiles-3.png)
 
 This configuration will require devices in the macOS Dynamic Group to install every minor system update within 10 days of the update's release. 
 
@@ -80,11 +80,11 @@ To build this profile go to Configs > Profiles > Create Profile > Passcode Polic
 - Maximum auto-lock time: 15 minutes
 - Maximum grace period before lock: None
 
-![](03-device-hardening-profiles-4.png)
+![](./attachments/03-device-hardening-profiles-4.png)
 
 Since this profile works for multiple OS Family types you can also uncheck the Scope options at the bottom of the page for iOS and iPadOS so this profile strictly runs for macOS.
 
-![](03-device-hardening-profiles-5.png)
+![](./attachments/03-device-hardening-profiles-5.png)
 
 Saving this profile will force devices in the group to auto-lock after 15 minutes of idle time and require a password immediately (no grace period).
 
@@ -92,11 +92,11 @@ Saving this profile will force devices in the group to auto-lock after 15 minute
 
 Now that our profiles are built, go back to our dynamic group by going to Devices > Groups > All macOS Devices >Profiles tab. There will be a dropdown box called `Assign Profiles by Name`. Click into this box and select all of our hardening profiles.
 
-![](03-device-hardening-profiles-6.png)
+![](./attachments/03-device-hardening-profiles-6.png)
 
 Once all of the profiles are checked, click the `Review` button in the top right corner which will pop out a Review & Save blade on the right side of the screen. Click `Save Changes` to assign the profiles to the dynamic group.
 
-![](03-device-hardening-profiles-7.png)
+![](./attachments/03-device-hardening-profiles-7.png)
 
 With these in place we now have the profiles ready to apply whenever a new macOS device gets put into our macOS Dynamic Group.
 
