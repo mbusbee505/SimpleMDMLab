@@ -1,5 +1,5 @@
 
-# Create Dynamic Group
+# Create macOS Dynamic Group
 
 Next up we will want to create a dynamic group for our macOS devices. To get to the Groups page click the navigation button on the left side bar. Next click the `(+)` button to create a new group.
 
