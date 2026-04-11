@@ -25,9 +25,3 @@ On the next page you will get a confirmation that it is complete. Click the `Dow
 Now go back to the SimpleMDM sign up page and click `Choose File` to upload the certificate we got from Apple to SimpleMDM. You will also need to enter your Apple ID associated with the certificate, then click `Upload`.
 
 ![](./attachments/01-setting-up-the-lab-5.png)
-# Generate the APN CSR 
-
-# Sign the CSR
-
-# Upload the Certificate to SimpleMDM
-
