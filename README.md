@@ -24,11 +24,12 @@ This lab is an end-to-end walkthrough of building a production-style Apple endpo
 Each section below links to a dedicated page with full steps and screenshots.
 
 1. [**Set up the lab environment**](Writeup/01-setting-up-the-lab.md)
-   1. Sign up for the SimpleMDM trial
-   2. Generate the APNs CSR from SimpleMDM
-   3. Sign the CSR through the Apple Push Certificates Portal
-   4. Upload the signed certificate back into SimpleMDM
-
+	1. Sign up for the SimpleMDM trial
+	2. Generate the APNs CSR from SimpleMDM
+	3. Sign the CSR through the Apple Push Certificates Portal
+	4. Upload the signed certificate back into SimpleMDM
+2. [**Build the macOS dynamic group**](02-create-dynamic-group.md)
+	1. Define the device attribute rules
 ## Repo Contents
 
 | Folder / File | What it is                                                      |
