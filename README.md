@@ -17,7 +17,6 @@ This lab is an end-to-end walkthrough of building a production-style Apple endpo
 - Managed Zoom deployment with enforced sign-in, SSO, and feature restrictions delivered via a managed app config
 - Custom configuration profile authoring and upload
 - Supervised Mode concepts and the ADE (formerly DEP) enrollment flow
-- Notes on managing a mixed macOS and Windows fleet, tying back to the Intune lab
 
 ## Lab Writeup
 
