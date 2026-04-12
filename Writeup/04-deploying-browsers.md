@@ -1,8 +1,9 @@
 
 # Deploying Browsers
 
-This configuration ensures all users with a Mac have the organization's preferred browser, Google Chrome, installed by default without having to take action. It also allows two other approved browsers to be available for download. This helps the organization restrict browser use to only those that have been vetted by the IT/Security teams. 
+SimpleMDM makes it easy to deploy apps to devices with its Shared Apps catalog. This configuration uses the Shared Apps provided to ensure all users with a Mac have the organization's preferred browser, Google Chrome, installed by default without having to take action. It also allows two other approved browsers to be available for download. This helps the organization restrict browser use to only those that have been vetted by the IT/Security teams. 
 # Adding Browsers to App Catalog
+
 Up next we want to automatically deploy Google Chrome to devices in our macOS dynamic group as well as provide FireFox and Brave to the user as optional downloads in SimpleMDM's App Catalog. 
 
 To do this we first need to put the add the browsers to the App catalog by going to Apps & Media > Catalog > Add App > Shared App

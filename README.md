@@ -43,7 +43,7 @@ Each section below links to a dedicated page with full steps and screenshots.
 		  1. Blocks Facebook sign-in
 		  2. Disables video reactions
 		  3. Forces SSO sign-in
-		  4. Adds one additional managed key with a written use case
+		  4. Disable screenshots
 ## Repo Contents
 
 | Folder / File | What it is                                                      |

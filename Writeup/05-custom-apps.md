@@ -1,4 +1,7 @@
 
+# Custom Apps
+
+You may need to install or make available an app that is not in the Apple Store or SimpleMDM's Shared App catalog. You may also need to tweak your app with specific settings. When this happens you may need to use the Custom App type. To showcase the power of Custom Apps we will installl the PDQ Connect Agent to show how we can provide the app with a registration token and the Zoom app to show how we can change settings of the installer with plist keys.
 # PDQ Connect Agent Custom App
 
 Next we are going to install a custom app for our macOS Devices. PDQ Connect Agent is a signed .pkg file that requires a registration token to verify the install. We do not have an active token for this app so we are going to leave a placeholder token for proof of concept.
