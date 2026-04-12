@@ -7,7 +7,9 @@ The macOS install file for the PDQ Connect Agent can be downloaded from [this li
 
 ![](./attachments/05-custom-apps.png)
 
-After the upload completes click the `Done` button to go back to the App Catalog page. Click into the newly created PDQConnectAgent custom app and navigate to the Managed Configuration tab. Here we need to enter the placeholder token for the installer. On the Managed Configuration tab click the green + button to add a new Key/Value pair. Once this is added, click `Save` to add the key.
+After the upload completes click the `Done` button to go back to the App Catalog page. Now we need to add the registration token. The preferred way Apple intends to inject settings into managed apps is to use Managed Configuration rather than exporting it with a script.
+
+Click into the newly created PDQConnectAgent custom app and navigate to the Managed Configuration tab. Here we need to enter the placeholder token for the installer. On the Managed Configuration tab click the green + button to add a new Key/Value pair. Once this is added, click `Save` to add the key.
 
 ![](./attachments/05-custom-apps-1.png)
 
