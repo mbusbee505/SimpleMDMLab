@@ -35,6 +35,7 @@ I found the following keys in Zoom's plist key list and added their values below
 | Force SSO Sign-in       | `EnforceSignInToJoin`      | Boolean    | true  |
 | Force SSO Sign-in       | `EnforceAppSignInToSSO`    | Boolean    | true  |
 | Disable Screenshots     | `DisableDesktopScreenshot` | Boolean    | true  |
+
 First to build the Zoom custom app we will need to download the [install file from here](https://zoom.us/download?os=mac) so we can upload it to the [Custom App page](https://a.simplemdm.com/admin/apps/new_binary). 
 
 > NOTE: I am just installing the Apple Silicon version of Zoom but you may need to also repeat these steps for the Intel version if your environment demands it.
