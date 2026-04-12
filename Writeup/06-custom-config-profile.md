@@ -158,16 +158,16 @@ Next we need to take the XML created in the last step and save it as a file call
 
 Lastly, we can unselect the Scope options for all device types besides macOS then click `Save` to save the profile.
 
-![](06-custom-config-profile.png)
+![](./attachments/06-custom-config-profile.png)
 
 # Assign Profile to Dynamic Group
 
 After the custom profile saves, you can assign it to the All macOS Devices group by clicking back into the Dock Configuration profile, then going to the Groups tab and clicking `Assign Group`.
 
-![](06-custom-config-profile-1.png)
+![](./attachments/06-custom-config-profile-1.png)
 
 Choose the `All macOS Devices` group from the dropdown and click `Assign`. We can confirm this was assigned by going to `Devices > Groups > All macOS Devices > Profiles` and see our Dock Configuration profile is listed.
 
-![](06-custom-config-profile-2.png)
+![](./attachments/06-custom-config-profile-2.png)
 
 
