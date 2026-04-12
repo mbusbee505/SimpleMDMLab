@@ -46,6 +46,7 @@ Each section below links to a dedicated page with full steps and screenshots.
   6. [**Author a custom configuration profile**](Writeup/06-custom-config-profile.md)
 	1. Build a .mobileconfig from scratch
 	2. Upload and assign to the dynamic group
+
 ## Repo Contents
 
 | Folder / File | What it is                                                                             |
