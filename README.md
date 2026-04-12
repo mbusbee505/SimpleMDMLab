@@ -37,6 +37,13 @@ Each section below links to a dedicated page with full steps and screenshots.
 4. [**Deploy web browsers**](Writeup/04-deploying-browsers.md)
 	1. Auto-install Google Chrome to the dynamic group
 	2. Make Firefox and Brave available through Self Service
+5. [**Custom app packaging**](Writeup/05-custom-apps.md)
+	1. Package the PDQ Connect agent with a placeholder registration token
+	2. Package Zoom with a managed app config that:
+		  1. Blocks Facebook sign-in
+		  2. Disables video reactions
+		  3. Forces SSO sign-in
+		  4. Adds one additional managed key with a written use case
 ## Repo Contents
 
 | Folder / File | What it is                                                      |
