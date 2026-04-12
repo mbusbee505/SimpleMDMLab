@@ -16,7 +16,6 @@ This lab is an end-to-end walkthrough of building a production-style Apple endpo
 - Custom app packaging for the PDQ Connect agent
 - Managed Zoom deployment with enforced sign-in, SSO, and feature restrictions delivered via a managed app config
 - Custom configuration profile authoring and upload
-- Supervised Mode concepts and the ADE (formerly DEP) enrollment flow
 
 ## Lab Writeup
 
@@ -44,11 +43,16 @@ Each section below links to a dedicated page with full steps and screenshots.
 		  2. Disables video reactions
 		  3. Forces SSO sign-in
 		  4. Disable screenshots
+  6. [**Author a custom configuration profile**](Writeup/06-custom-config-profile.md)
+	1. Build a .mobileconfig from scratch
+	2. Upload and assign to the dynamic group
 ## Repo Contents
 
-| Folder / File | What it is                                                      |
-| ------------- | --------------------------------------------------------------- |
-| `Writeup/`    | Step-by-step lab documentation with screenshots                 |
+| Folder / File | What it is                                                                             |
+| ------------- | -------------------------------------------------------------------------------------- |
+| `Writeup/`    | Step-by-step lab documentation with screenshots                                        |
+| `Profiles/`   | Exported .mobileconfig files for every profile built in the lab                        |
+| `CustomApps/` | Custom app definitions, managed config plists, and the placeholder PDQ Connect package |
 
 ## Helpful Links
 
@@ -56,9 +60,8 @@ Each section below links to a dedicated page with full steps and screenshots.
 
 - **SimpleMDM admin:** https://a.simplemdm.com
 - **Apple Push Certificates Portal:** https://identity.apple.com/pushcert
-- **Apple Business Manager:** https://business.apple.com
 
 ### Trials and Downloads
 
 - **SimpleMDM free trial:** https://simplemdm.com/pricing/
-- **Zoom IT installer:** https://zoom.us/download/zoomitinstaller
+
