@@ -34,6 +34,9 @@ Each section below links to a dedicated page with full steps and screenshots.
 	2. Application Firewall
 	3. Managed Software Updates with a 10 day deferral on minor releases
 	4. 15 minute screen lock enforcement
+4. [**Deploy web browsers**](Writeup/04-deploying-browsers.md)
+	1. Auto-install Google Chrome to the dynamic group
+	2. Make Firefox and Brave available through Self Service
 ## Repo Contents
 
 | Folder / File | What it is                                                      |
